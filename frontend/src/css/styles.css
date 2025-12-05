@@ -1,0 +1,14 @@
+/* ======= Colores ======= */
+:root {
+  --color-fondo: linear-gradient(135deg, #AEEBE3 0%, #67C7B7 50%, #4C9A92 100%); 
+  --color-primario: #4C9A92;
+  --color-secundario: #67C7B7;
+  --color-fondo-alternativo: #F5FBFA;
+  --color-borde: #D9E7E4;
+  --color-acento: #F28C8C;
+  --color-titulo: #2E3C3A;
+  --color-texto-secundario: #6C7A78;
+  --color-exito: #52C88C;
+  --sombra: rgba(76, 154, 146, 0.15);
+  --transicion: 0.3s ease;
+}
